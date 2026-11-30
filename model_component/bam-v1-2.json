@@ -1,0 +1,19 @@
+{
+    "validation_key": "bam-v1-2",
+    "ui_label": "BAM v1.2",
+    "description": "1. Main processes simulated Global spectral atmospheric general circulation model of CPTEC/INPE (Brazil), derived from the CPTEC/COLA AGCM. Eulerian spectral dynamics with triangular truncation T62 on a reduced quadratic Gaussian grid, with 42 sigma levels and a 720 s time step. Humidity is transported with a semi-Lagrangian scheme in grid-point space, and a mass conservation correction is applied.  2. Key physics/parameterizations Radiation: CLIRAD with the Tarasova modifications, for shortwave (every hour) and longwave (every 3 hours). Deep convection: Arakawa-Schubert. Shallow convection: Tiedtke. Cloud microphysics: two-moment Morrison scheme with five species (cloud droplets, cloud ice, rain, snow and graupel); cloud fraction as in CAM5. A thermal plume model for boundary-layer thermals. Boundary layer: Park-Bretherton moist turbulence scheme; surface layer: Jimenez et al. (2012). Orographic gravity-wave drag: ECMWF scheme. Land surface: IBIS 2.6, registered as a separate component.  3. Notable features of this version BAM 1.2 with the changes made for BESM-CMIP7: greenhouse gases, solar constant and orbit (Berger, 1978) are read from the CMIP7 forcing file, and the CO2 used in the radiation is also used in the IBIS photosynthesis. Ozone is a fixed field, and aerosols are prescribed from the Kinne (2013) climatology (no prognostic aerosol or chemistry). Coupled to MOM6 and SIS2 through the FMS coupler, using 10 m temperature and humidity.",
+    "code_base": "Private",
+    "component": "atmosphere",
+    "family": "",
+    "references": [
+        "https://doi.org/10.1175/WAF-D-16-0062.1",
+        "https://doi.org/10.1175/2008MWR2556.1"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "bam-v1-2"
+}
