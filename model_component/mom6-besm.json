@@ -1,0 +1,19 @@
+{
+    "validation_key": "mom6-besm",
+    "ui_label": "MOM6-BESM",
+    "description": "1. Main processes simulated Ocean general circulation based on the GFDL Modular Ocean Model version 6 (MOM6), run in layered (isopycnal) mode without ALE regridding, in the style of the GOLD ocean of GFDL ESM2G. Boussinesq hydrostatic primitive equations with split-explicit time stepping, on a 1 deg tripolar grid (0.25 deg in latitude near the equator) with 63 layers: a 2-layer bulk mixed layer and 2 buffer layers over 59 isopycnal layers (sigma-2 targets from 1009.42 to 1038.30 kg m-3). Wright equation of state. Bathymetry from GEBCO 2023.  2. Key physics/parameterizations Bulk mixed layer with wind- and buoyancy-driven entrainment. Mesoscale eddy effects: thickness diffusion (Gent-McWilliams type) with a Visbeck-type variable diffusivity scaled by resolution, and along-layer tracer diffusion. Submesoscale mixed-layer restratification (Fox-Kemper et al.). Lateral viscosity: Laplacian plus Smagorinsky biharmonic, scaled by resolution. Interior mixing: Jackson shear-driven mixing, internal-tide mixing and a Henyey background diffusivity. Quadratic bottom drag. Geothermal heating. Shortwave penetration depends on SeaWiFS chlorophyll (3 bands).  3. Notable features of this version Based on the NOAA-GFDL MOM6 code (dev/gfdl branch, August 2020). The local INPE changes are technical only (compiler compatibility and restart file names); the model physics is unchanged. Coupled to the BAM atmosphere and to the SIS2 sea ice through the FMS coupler.",
+    "code_base": "Private",
+    "component": "ocean",
+    "family": "",
+    "references": [
+        "https://doi.org/10.1029/2019MS001726",
+        "https://doi.org/10.1175/JCLI-D-11-00560.1"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "mom6-besm"
+}
