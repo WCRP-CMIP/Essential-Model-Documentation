@@ -1,0 +1,20 @@
+{
+    "validation_key": "pism-v2-2-2",
+    "ui_label": "PISM-v2.2.2",
+    "description": "The Parallel Ice Sheet Model (PISM) is an open source, parallel, high-resolution land ice (i.e. ice sheet) model, principally driven by gravity and the surface mass balance. Gravity is partly balanced by lateral and bottom friction, the resulting shear stress balance in the ice body (which depends on the ice temperature field via a polythermal, enthalpy-based energy-conserving scheme) determines the ice flow. PISM includes marine ice sheet physics with dynamic calving fronts. Here the PISM v2.2.2 version is used, while it is coupled to an ESM, like for instance EC-Earth4-ESM-1. Atmospheric fields are mapped to the ice-sheet grids to provide ice-surface temperature and a down-scaled surface mass-balance over the ice sheets forcing PISMs ice mechanics, while ocean fields provide forcing for ice-ocean interactions. PISM supplies evolving ice-sheet geometry and freshwater fluxes to the coupled ESM system in which the albedo updates determine the mutual interaction of the components.",
+    "code_base": "https://github.com/pism/pism",
+    "component": "land-ice",
+    "family": "pism",
+    "references": [
+        "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2008JF001179",
+        "https://tc.copernicus.org/articles/5/715/2011/",
+        "https://doi.org/10.5281/zenodo.1199019"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "pism-v2-2-2"
+}
