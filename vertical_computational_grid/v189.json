@@ -1,0 +1,18 @@
+{
+  "validation_key": "v189",
+  "ui_label": "height grid with 31 levels.",
+  "description": "The vertical grid of PISM for Antartica uses a shifted physical height coordinate measured in meters upward from the base of the ice (z = 0). Unlike terrain-following sigma coordinates, z is unscaled and fixed in space across a 5000 m computational domain, with the ice occupying 0 ≤ z ≤ H(x,y,t). The grid comprises 31 quadratically spaced vertical levels, with layer thickness increasing from ~45.83 m at the ice base to ~287.5 m at the top of the domain to capture crucial basal processes at higher vertical resolution.",
+  "bottom_layer_thickness": 45.83,
+  "n_z": 31,
+  "n_z_range": "",
+  "top_layer_thickness": 287.5,
+  "total_thickness": 5000,
+  "vertical_coordinate": "height",
+  "@context": "_context",
+  "@type": [
+    "emd",
+    "wcrp:vertical_computational_grid",
+    "esgvoc:VerticalComputationalGrid"
+  ],
+  "@id": "v189"
+}
