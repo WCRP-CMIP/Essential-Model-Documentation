@@ -121,8 +121,7 @@ body:
       options:
         - "Not specified"
         - "Antarctica"
-        - "Arctic"
-        - "Global"
+        - "Greenland"
     validations:
       required: true
 
@@ -145,7 +144,8 @@ body:
         
         </details>
       options:
-        - "No options available"
+        - "Not specified"
+        - "Adaptive"
       default: 0
     validations:
       required: true
