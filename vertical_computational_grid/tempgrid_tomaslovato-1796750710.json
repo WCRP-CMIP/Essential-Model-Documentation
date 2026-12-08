@@ -1,0 +1,18 @@
+{
+    "validation_key": "tempgrid_tomaslovato-1796750710",
+    "ui_label": "depth grid with 75 levels.",
+    "description": "Vertical discretization uses a partial step formulation with 75 levels. Layer thicknesses increase non-uniformly from ~1 m at the surface to ~200 m at the bottom; they are subsequently time dependent.",
+    "bottom_layer_thickness": 203.75077,
+    "n_z": 75,
+    "n_z_range": "",
+    "top_layer_thickness": 1,
+    "total_thickness": 5800.0,
+    "vertical_coordinate": "depth",
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:vertical_computational_grid",
+        "esgvoc:VerticalComputationalGrid"
+    ],
+    "@id": "tempgrid_tomaslovato-1796750710"
+}
