@@ -1,0 +1,18 @@
+{
+    "validation_key": "tempgrid_tomaslovato-1796750034",
+    "ui_label": "atmosphere-hybrid-sigma-pressure-coordinate grid with 58 levels.",
+    "description": "Hybrid sigma-pressure coordinate with 58 layers (59 half-levels), used by the CMCC-ESM3 atmosphere.",
+    "bottom_layer_thickness": 42,
+    "n_z": 58,
+    "n_z_range": "",
+    "top_layer_thickness": "",
+    "total_thickness": 42100,
+    "vertical_coordinate": "atmosphere-hybrid-sigma-pressure-coordinate",
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:vertical_computational_grid",
+        "esgvoc:VerticalComputationalGrid"
+    ],
+    "@id": "tempgrid_tomaslovato-1796750034"
+}
