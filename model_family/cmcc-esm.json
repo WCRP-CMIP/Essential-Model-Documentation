@@ -1,0 +1,30 @@
+{
+    "validation_key": "cmcc-esm",
+    "ui_label": "CMCC-ESM",
+    "description": "The CMCC Earth System Model family simulates the coupled global climate and carbon cycle dynamics for past, contemporary, and future projections.",
+    "collaborative_institutions": "",
+    "established": 2011,
+    "family_type": "model",
+    "primary_institution": "cmcc",
+    "references": [
+        "https://www.cmcc.it/what-we-do/data-services-and-applications/data-list"
+    ],
+    "representative_member": "CMCC-ESM2",
+    "scientific_domains": [
+        "aerosol",
+        "atmosphere",
+        "land-surface",
+        "ocean",
+        "ocean-biogeochemistry",
+        "land-ice",
+        "sea-ice"
+    ],
+    "website": "https://www.cmcc.it/what-we-do/data-services-and-applications/data-list",
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_family",
+        "esgvoc:ModelFamily"
+    ],
+    "@id": "cmcc-esm"
+}
