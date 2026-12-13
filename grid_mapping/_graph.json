@@ -8,21 +8,21 @@
     "Collection"
   ],
   "contents": [
-    {"@id": "lambert-conformal-conic"},
-    {"@id": "latitude-longitude"},
-    {"@id": "rotated-latitude-longitude"},
-    {"@id": "albers-conical-equal-area"},
-    {"@id": "stereographic"},
-    {"@id": "geostationary"},
-    {"@id": "vertical-perspective"},
     {"@id": "polar-stereographic"},
     {"@id": "healpix"},
-    {"@id": "lambert-azimuthal-equal-area"},
+    {"@id": "sinusoidal"},
+    {"@id": "geostationary"},
+    {"@id": "azimuthal-equidistant"},
+    {"@id": "lambert-conformal-conic"},
+    {"@id": "transverse-mercator"},
+    {"@id": "rotated-latitude-longitude"},
     {"@id": "mercator"},
     {"@id": "orthographic"},
-    {"@id": "sinusoidal"},
-    {"@id": "azimuthal-equidistant"},
-    {"@id": "transverse-mercator"},
-    {"@id": "lambert-cylindrical-equal-area"}
+    {"@id": "lambert-azimuthal-equal-area"},
+    {"@id": "stereographic"},
+    {"@id": "latitude-longitude"},
+    {"@id": "albers-conical-equal-area"},
+    {"@id": "lambert-cylindrical-equal-area"},
+    {"@id": "vertical-perspective"}
   ]
 }
