@@ -1,0 +1,21 @@
+{
+    "validation_key": "inca-v7",
+    "ui_label": "INCA v7",
+    "description": "INCA (INteraction with Chemistry and Aerosols, v7) is the on-line atmospheric chemistry–aerosol model of the IPSL Earth System Model. It represents tropospheric and stratospheric gas phase chemistry, including in the troposphere CH₄–NOₓ–CO–NMHC–O₃ chemistry and halogen chemistry in the stratosphere. Tropospheric aerosols are represented based on a combination of accumulation and coarse log-normal modes, with soluble and insoluble particles treated as independent modes. Version 7 includes 174 tracers, 414 homogeneous and heterogeneous reactions, and 80 photolysis reactions. It represents the main atmospheric chemical cycles, including emissions, transport, chemical transformations, aerosol formation and evolution, and wet and dry deposition. The current configuration uses a horizontal resolution of 1.25° × 2.5° and 79 vertical levels, allowing a detailed representation of atmospheric composition and its interactions with climate.",
+    "code_base": "private",
+    "component": "atmospheric-chemistry",
+    "family": "no-family",
+    "references": [
+        "https://doi.org/10.1029/2003JD003957",
+        "https://doi.org/10.5194/acp-14-11031-2014",
+        "https://doi.org/10.1029/2019MS001940",
+        "https://doi.org/10.1029/2019MS002010"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "inca-v7"
+}
