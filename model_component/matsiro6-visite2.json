@@ -1,0 +1,22 @@
+{
+    "validation_key": "matsiro6-visite2",
+    "ui_label": "MATSIRO6-VISITe2",
+    "description": "The land component of MIROC-ES3 combines the MATSIRO land-surface model (Takata et al., 2003) with the VISIT-e2 terrestrial biogeochemistry model (Ito and Inatomi, 2012). MATSIRO uses the land-surface physical parameterizations of MIROC6 (Tatebe et al., 2019; MATSIRO6 Document Writing Team, 2021), representing surface energy and water exchanges, canopy interception and transpiration, soil heat and moisture transport with liquid and frozen water, and snow processes. VISIT simulates the terrestrial carbon and nitrogen cycles, including vegetation and soil carbon pools and the effects of land-use change, following its implementation in MIROC-ES2L (Hajima et al., 2020). The component runs on the T85 atmospheric grid.",
+    "code_base": "private",
+    "component": "land-surface",
+    "family": "no-family",
+    "references": [
+        "https://doi.org/10.1016/S0921-8181(03)00030-4",
+        "https://doi.org/10.15083/0002000181",
+        "https://doi.org/10.5194/gmd-12-2727-2019",
+        "https://doi.org/10.1175/JHM-D-10-05034.1",
+        "https://doi.org/10.5194/gmd-13-2197-2020"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "matsiro6-visite2"
+}
