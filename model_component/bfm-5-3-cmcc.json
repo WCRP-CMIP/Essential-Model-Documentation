@@ -1,0 +1,18 @@
+{
+    "validation_key": "bfm-5-3-cmcc",
+    "ui_label": "bfm-5-3-cmcc",
+    "description": "BFM simulates the biogeochemical cycling of carbon, nitrogen, phosphorus, silicon, iron and oxygen through the lower marine food web. Phytoplankton, bacteria and zooplankton functional groups grow, graze, respire and die, exchanging matter with dissolved and particulate organic pools and inorganic nutrients. Physics is supplied by a host model, which provides transport, mixing, temperature, salinity and surface forcing, while BFM computes source and sink terms. Light is attenuated through the water column by chlorophyll, using either a two-band or a three-band spectral scheme. Growth follows variable-stoichiometry, light-limited formulations with temperature-dependent rates and nutrient limitation",
+    "code_base": "https://github.com/CMCC-Foundation/bfm-esm3",
+    "component": "ocean-biogeochemistry",
+    "family": "bfm",
+    "references": [
+        "https://paper.under.review"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "bfm-5-3-cmcc"
+}
