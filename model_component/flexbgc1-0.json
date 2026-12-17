@@ -1,0 +1,19 @@
+{
+    "validation_key": "flexbgc1-0",
+    "ui_label": "FlexBGC1.0",
+    "description": "FlexBGC1.0 is the ocean biogeochemistry component of MIROC-ES3, embedded in the COCO 4.9 ocean model and calculated on the same grid. The model represents the oceanic cycles of carbon, nitrogen, phosphorus, iron, oxygen, and nitrous oxide. The model components include normal phytoplankton, nitrogen fixer, zooplankton, particulate and dissolved organic matter, and inorganic nutrients. The model represents phytoplankton acclimation to environmental conditions by optimizing resource allocation between light and nutrient acquisition (Pahlow, 2005; Pahlow et al., 2020), which determines the ratios of carbon, nitrogen, phosphorus, and chlorophyll in phytoplankton.",
+    "code_base": "private",
+    "component": "ocean-biogeochemistry",
+    "family": "no-family",
+    "references": [
+        "https://doi.org/10.3354/meps287033",
+        "https://doi.org/10.5194/gmd-13-4663-2020"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "flexbgc1-0"
+}
