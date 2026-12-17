@@ -1,0 +1,18 @@
+{
+    "validation_key": "hydros-1-0-cmcc",
+    "ui_label": "hydros-1-0-cmcc",
+    "description": "The model routes runoff from land to the ocean along a gridded river network, carrying liquid and ice tracers and conserving water volume until it leaves at coastal outlets. Each cell stores a water volume and passes it downstream to a single neighbouring cell, with optional flood adjustments. Outflow follows a linear reservoir: volume times effective velocity, divided by flow distance.",
+    "code_base": "https://github.com/CMCC-Foundation/hydros-cm/releases/tag/hydros-esm3",
+    "component": "land-surface",
+    "family": "hydros",
+    "references": [
+        "https://paper.under.review"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "hydros-1-0-cmcc"
+}
