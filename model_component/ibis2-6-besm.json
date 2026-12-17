@@ -1,0 +1,19 @@
+{
+    "validation_key": "ibis2-6-besm",
+    "ui_label": "IBIS2.6-BESM",
+    "description": "1. Main processes simulated Land surface model based on the Integrated Biosphere Simulator (IBIS) version 2.6, embedded in the BAM atmosphere and computed on the land points of the BAM reduced Gaussian grid. It simulates the exchange of energy, water, momentum and CO2 between the soil, the vegetation, the snow and the atmosphere, with 12 plant functional types, 6 soil layers (16 m deep), 3 snow layers and 2 radiation bands (visible and near-infrared).  2. Key physics/parameterizations Two-layer canopy (trees in the upper canopy; shrubs and grasses in the lower canopy) with leaf photosynthesis and stomatal conductance; the CO2 used in the photosynthesis is the same as in the atmospheric radiation, updated every time step. Daily prognostic leaf phenology (cold- and drought-deciduous). Soil water and heat transport in 6 layers (0.10, 0.15, 0.25, 0.50, 5 and 10 m thick) and a 3-layer snow model. Vegetation types and soil texture are prescribed from input maps.  3. Notable features of this version IBIS 2.6 with the changes made for BESM-CMIP7: albedo corrections (ibis_alb_scheme = 2: no artificial cap on the visible and near-infrared albedo, direct and diffuse albedos passed to the radiation in the correct order, and a temperature-dependent snow albedo on land ice) and bare-soil albedo from the CLM5 soil colours and soil moisture (ibis_soil_alb_scheme = 1). The vegetation distribution and the potential leaf area index are fixed (no dynamic vegetation, no fire) and the soil biogeochemistry is off, so there is no interactive land carbon cycle. Land ice is a fixed surface type whose snow pack is reset to a fixed depth every time step, without an ice-sheet model. River runoff is not passed to the ocean; the ocean receives a prescribed river discharge climatology (Dai and Trenberth, 2002).",
+    "code_base": "private",
+    "component": "land-surface",
+    "family": "no-family",
+    "references": [
+        "https://doi.org/10.1029/96GB02692",
+        "https://doi.org/10.1029/1999GB001138"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "ibis2-6-besm"
+}
