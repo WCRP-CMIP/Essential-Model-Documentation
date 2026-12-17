@@ -1,0 +1,18 @@
+{
+    "validation_key": "nemo-4-2-cmcc",
+    "ui_label": "nemo-4-2-cmcc",
+    "description": "NEMO simulates global and regional ocean circulation by solving the primitive equations on an Arakawa C-grid. It covers the evolution of temperature, salinity and currents, air-sea heat, freshwater and momentum exchange, tides, and ocean-ice-shelf interaction. Key physics include the EOS-80 equation of state, TKE vertical mixing with enhanced convection, Gent-McWilliams and Redi isopycnal tracer diffusion, laplacian lateral viscosity, penetrating solar radiation, bottom friction, and a split-explicit free surface with a z* variable-volume coordinate.",
+    "code_base": "https://github.com/CMCC-Foundation/NEMO-cime/tree/cmcc-esm3",
+    "component": "ocean",
+    "family": "nemo",
+    "references": [
+        "https://paper.under.review"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "nemo-4-2-cmcc"
+}

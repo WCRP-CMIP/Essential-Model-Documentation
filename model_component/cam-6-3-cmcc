@@ -1,0 +1,18 @@
+{
+    "validation_key": "cam-6-3-cmcc",
+    "ui_label": "cam-6-3-cmcc",
+    "description": "CAM simulates the atmospheric general circulation: radiative transfer, turbulence and boundary-layer mixing, moist convection, cloud formation and precipitation, aerosol and trace-gas chemistry, and gravity-wave momentum deposition. Its key parameterizations are CLUBB, a higher-order closure that unifies turbulence, shallow convection and cloud macrophysics; the MG2 two-moment cloud microphysics with prognostic precipitation; Zhang-McFarlane deep convection; RRTMG radiation; the four-mode MAM4 aerosol scheme; and orographic, frontal and convective gravity-wave drag. Notable features are the spectral-element dynamical core with CSLAM tracer transport and the coarser pg3 physics grid, retuned physics for that grid, and improved treatment of dust, ice nucleation and surface drag.",
+    "code_base": "https://github.com/CMCC-Foundation/CAM/tree/cmcc-esm3",
+    "component": "atmosphere",
+    "family": "cam",
+    "references": [
+        "https://paper.under.review"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "cam-6-3-cmcc"
+}

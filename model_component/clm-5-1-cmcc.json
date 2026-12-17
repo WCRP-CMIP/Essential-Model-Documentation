@@ -1,0 +1,18 @@
+{
+    "validation_key": "clm-5-1-cmcc",
+    "ui_label": "clm-5-1-cmcc",
+    "description": "CLM simulates the exchange of energy, water, carbon and nitrogen between the land surface and the atmosphere. It covers vegetation, soil, snow, lakes, glaciers and urban areas, including the carbon and nitrogen cycles with methane, fire and land use. Its physics includes Monin-Obukhov surface fluxes, two-stream canopy radiation, snow optics and aging, Richards-equation soil water flow, plant hydraulic stress, and a Medlyn-type stomatal conductance. The biogeochemistry uses vertically resolved, pool-based decomposition with nitrification and denitrification. This version has a 20-layer soil column over five bedrock layers, up to 12 snow layers with a 10 m depth cap, a 10-layer lake model, glacier columns on the same ground grid, and prognostic crops and fire. It is configured for global use on an unstructured grid.",
+    "code_base": "https://github.com/CMCC-Foundation/CTSM/tree/cmcc-esm3",
+    "component": "land-surface",
+    "family": "clm",
+    "references": [
+        "https://paper.under.review"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "clm-5-1-cmcc"
+}

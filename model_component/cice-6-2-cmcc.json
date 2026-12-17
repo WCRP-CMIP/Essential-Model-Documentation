@@ -1,0 +1,18 @@
+{
+    "validation_key": "cice-6-2-cmcc",
+    "ui_label": "cice-6-2-cmcc",
+    "description": "CICE simulates the dynamic and thermodynamic evolution of sea ice: ice drift and deformation under wind, ocean and internal stresses, transport of ice area, thickness and tracers, vertical heat transfer through snow and ice, and growth, melt, ridging and rafting. Its key physics include an elastic-viscous-plastic rheology for dynamics, a multicategory ice thickness distribution (five categories here) with remapping-based transport, multilayer thermodynamics following Bitz and Lipscomb, and Delta-Eddington radiative transfer with melt ponds. This version is notable for separating the column physics into the Icepack package, which allows reuse in other models, and for the 11-layer vertical grid used here, with three snow and eight ice layers whose thicknesses scale with local snow and ice thickness.",
+    "code_base": "https://github.com/CMCC-Foundation/CICE/tree/cmcc-esm3",
+    "component": "sea-ice",
+    "family": "cice",
+    "references": [
+        "https://paper.under.review"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "cice-6-2-cmcc"
+}
