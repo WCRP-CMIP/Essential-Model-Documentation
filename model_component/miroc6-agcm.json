@@ -1,0 +1,25 @@
+{
+    "validation_key": "miroc6-agcm",
+    "ui_label": "MIROC6-AGCM",
+    "description": "The MIROC6 atmospheric component used in MIROC-ES3 is based on the CCSR-NIES atmospheric general circulation model, which has been developed through successive versions of the MIROC climate model (e.g., Watanabe et al., 2010; Tatebe et al., 2019). It uses a spectral dynamical core with T85 horizontal resolution (~1.4°) and a hybrid σ–p vertical coordinate with 40 levels and a model top at 3 hPa. Physical parameterizations include radiation (Sekiguchi and Nakajima, 2008), turbulence (Nakanishi and Niino, 2004), cumulus convection (Chikira and Sugiyama, 2010), large-scale condensation (Watanabe et al., 2009), and orographic gravity-wave drag (McFarlane, 1987). As in MIROC6 (Tatebe et al., 2019), a shallow convection scheme driven by boundary-layer turbulence (Park and Bretherton, 2009) is also included.",
+    "code_base": "private",
+    "component": "atmosphere",
+    "family": "no-family",
+    "references": [
+        "https://doi.org/10.1175/2010JCLI3679.1",
+        "https://doi.org/10.5194/gmd-12-2727-2019",
+        "https://doi.org/10.1016/j.jqsrt.2008.07.013",
+        "https://doi.org/10.1023/B:BOUN.0000020164.04146.98",
+        "https://doi.org/10.1175/2010JAS3316.1",
+        "https://doi.org/10.1175/2008JCLI2557.1",
+        "https://doi.org/10.1007/s00382-008-0489-0",
+        "https://doi.org/10.1175/1520-0469(1987)044<1775:TEOOEG>2.0.CO;2"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "miroc6-agcm"
+}
