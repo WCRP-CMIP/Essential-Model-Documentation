@@ -1,0 +1,79 @@
+{
+    "validation_key": "cmcc-esm3",
+    "ui_label": "cmcc-esm3",
+    "description": "CMCC-ESM3 is the Earth System Model of the Euro-Mediterranean Center on Climate Change (CMCC) prepared for CMIP7. It couples CAM6.3, which simulates atmospheric dynamics and physics, with CLM5.1, which represents land surface (including glaciers), hydrology, vegetation and terrestrial carbon and nitrogen cycles. CICE6.2 simulates sea-ice dynamics and thermodynamics, and NEMO4.2 provides the ocean general circulation. BFM5.3 models marine biogeochemistry, nutrient cycling and the ocean carbon cycle. Together with CLM's land carbon cycle, BFM gives the model interactive carbon cycling on land and in the ocean, which supports emission-driven experiments and carbon-climate feedback studies. Main components (atmosphere, land, ocean, sea ice) use a nominal horizontal resolution of 1°. CAM includes an aerosols module (MAM4) and a simplified atmospheric chemistry, while interactive land ice sheets are not included.",
+    "calendar": [
+        "365-day"
+    ],
+    "coupled_components": [
+        [
+            "atmosphere",
+            "ocean"
+        ],
+        [
+            "atmosphere",
+            "land-surface"
+        ],
+        [
+            "atmosphere",
+            "sea-ice"
+        ],
+        [
+            "land-surface",
+            "ocean"
+        ],
+        [
+            "sea-ice",
+            "ocean"
+        ]
+    ],
+    "crs": "A[AcAe](L,O,Si)L(O)O[Ob](Si)Si",
+    "dynamic_components": [
+        "aerosol",
+        "atmosphere",
+        "atmospheric-chemistry",
+        "land-surface",
+        "ocean",
+        "ocean-biogeochemistry",
+        "sea-ice"
+    ],
+    "embedded_components": [
+        [
+            "aerosol",
+            "atmosphere"
+        ],
+        [
+            "atmospheric-chemistry",
+            "atmosphere"
+        ],
+        [
+            "ocean-biogeochemistry",
+            "ocean"
+        ]
+    ],
+    "family": "cmcc-esm",
+    "model_components": [
+        "atmosphere_cam-6-3-cmcc_h182_v193",
+        "land-surface_clm-5-1-cmcc_h182_v195",
+        "sea-ice_cice-6-2-cmcc_h188_v194",
+        "ocean_nemo-4-2-cmcc_h186_v191",
+        "ocean-biogeochemistry_bfm-5-3-cmcc_h186_v191",
+        "land-surface_hydros-1-0-cmcc_h187_no-vertical"
+    ],
+    "name": "cmcc-esm3",
+    "omitted_components": [
+        "land-ice"
+    ],
+    "prescribed_components": [],
+    "references": [
+        "https://paper.under.review"
+    ],
+    "release_year": 2026,
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model",
+        "esgvoc:Model"
+    ],
+    "@id": "cmcc-esm3"
+}
