@@ -1,0 +1,16 @@
+{
+  "validation_key": "h187",
+  "ui_label": "",
+  "description": "Regular global latitude–longitude horizontal grid with 0.5° spacing (259,200 cells in total). Cell centres run from -179.75° to 179.75° east and from -89.75° to 89.75° north, covering the globe. All variables are stored at cell centres (collocated, Arakawa-A-like), and water moves between neighbouring cells along eight compass flow directions.",
+  "arrangement": "arakawa-a",
+  "horizontal_subgrids": [
+    "g297_mass_velocity"
+  ],
+  "@context": "_context",
+  "@type": [
+    "emd",
+    "wcrp:horizontal_computational_grid",
+    "esgvoc:HorizontalComputationalGrid"
+  ],
+  "@id": "h187"
+}
