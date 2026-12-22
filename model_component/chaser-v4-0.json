@@ -1,0 +1,20 @@
+{
+    "validation_key": "chaser-v4-0",
+    "ui_label": "CHASER V4.0",
+    "description": "CHASER (Sudo et al., 2002) is an atmospheric chemistry module embedded in the MIROC atmospheric general circulation model. It simulates tropospheric and stratospheric chemistry, together with emissions, dry and wet deposition, and transport calculated online with the host atmosphere. The chemical scheme considers 96 species and 268 reactions (58 photolysis, 185 kinetic, 21 heterogeneous, and 4 aqueous-phase reactions), including the O3–HOx–NOx–CO–VOCs system and halogen (Cl and Br) chemistry with the parameterization of polar stratospheric clouds (Sekiya and Sudo, 2014). Photolysis rates and wet deposition are calculated online with the radiation and convection/large-scale condensation schemes of the host atmosphere, respectively. CHASER V4.0 also takes into account aerosol chemistry, including the SO4^2-–NO3^-–NH4^+ system, heterogeneous SO2 oxidation on dust, the aging of hydrophobic black carbon (BC) to hydrophilic BC, and secondary organic aerosol (SOA) formation (Sekiya et al., 2023). In MIROC-ES3, the SPRINTARS aerosol module is embedded in CHASER, and CHASER interacts online with the MATSIRO6-VISITe2 land surface and FlexBGC ocean biogeochemistry components.",
+    "code_base": "private",
+    "component": "atmospheric-chemistry",
+    "family": "no-family",
+    "references": [
+        "https://doi.org/10.1029/2001JD001113",
+        "https://doi.org/10.1002/2013JD020838",
+        "https://doi.org/10.1126/sciadv.adh2688"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "chaser-v4-0"
+}
