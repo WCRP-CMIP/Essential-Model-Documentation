@@ -1,0 +1,18 @@
+{
+    "validation_key": "tempgrid_yingbao-fio-1798168011",
+    "ui_label": "atmosphere-hybrid-sigma-pressure-coordinate grid with 30 levels.",
+    "description": "hybrid sigma-pressure coordinate with fixed interface coefficients; layer pressure thickness varies horizontally and temporally with surface pressure in lower layers; upper layers approach constant pressure levels with the top layer interface at 2.255 hPa.",
+    "bottom_layer_thickness": "",
+    "n_z": 30,
+    "n_z_range": "",
+    "top_layer_thickness": "",
+    "total_thickness": "",
+    "vertical_coordinate": "atmosphere-hybrid-sigma-pressure-coordinate",
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:vertical_computational_grid",
+        "esgvoc:VerticalComputationalGrid"
+    ],
+    "@id": "tempgrid_yingbao-fio-1798168011"
+}
