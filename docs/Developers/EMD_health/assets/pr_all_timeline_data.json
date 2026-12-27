@@ -1,12 +1,12 @@
 {
   "meta": {
     "repository": "WCRP-CMIP/Essential-Model-Documentation",
-    "generated_at": "2026-12-20T07:15:08.851383+00:00",
-    "pr_count": 943,
+    "generated_at": "2026-12-27T07:53:52.653816+00:00",
+    "pr_count": 954,
     "merged_pr_count": 718,
     "closed_pr_count": 204,
-    "open_pr_count": 21,
-    "event_count": 8366,
+    "open_pr_count": 32,
+    "event_count": 8411,
     "body_edits_included": true,
     "event_types": [
       "body_edit",
@@ -15610,12 +15610,14 @@
       "status": "open",
       "state": "open",
       "created_at": "2026-12-17T10:24:08Z",
-      "updated_at": "2026-12-17T10:24:20Z",
+      "updated_at": "2026-12-23T01:58:19Z",
       "merged_at": null,
       "closed_at": null,
       "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/1986",
-      "labels": [],
-      "event_count": 4
+      "labels": [
+        "reviewer-comment"
+      ],
+      "event_count": 8
     },
     {
       "number": 1989,
@@ -15748,6 +15750,171 @@
         "approved"
       ],
       "event_count": 11
+    },
+    {
+      "number": 2013,
+      "title": "Correct ARTS-ESM atmospheric V grid cell counts",
+      "author": "mashatarasevich",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-21T12:11:49Z",
+      "updated_at": "2026-12-21T12:11:49Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2013",
+      "labels": [],
+      "event_count": 1
+    },
+    {
+      "number": 2014,
+      "title": "Correct ARTS-ESM ocean grid cell counts and southernmost latitudes",
+      "author": "mashatarasevich",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-21T12:28:11Z",
+      "updated_at": "2026-12-21T12:28:11Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2014",
+      "labels": [],
+      "event_count": 1
+    },
+    {
+      "number": 2015,
+      "title": "New Model : FGOALS-f3-HH",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-23T09:49:23Z",
+      "updated_at": "2026-12-27T02:57:36Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2015",
+      "labels": [],
+      "event_count": 5
+    },
+    {
+      "number": 2017,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100185",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-24T08:19:38Z",
+      "updated_at": "2026-12-24T08:19:47Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2017",
+      "labels": [],
+      "event_count": 4
+    },
+    {
+      "number": 2019,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100774",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-24T08:29:05Z",
+      "updated_at": "2026-12-25T03:45:47Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2019",
+      "labels": [],
+      "event_count": 5
+    },
+    {
+      "number": 2022,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798162252",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-25T02:58:54Z",
+      "updated_at": "2026-12-25T02:59:05Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2022",
+      "labels": [],
+      "event_count": 4
+    },
+    {
+      "number": 2025,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798161767",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-25T03:09:02Z",
+      "updated_at": "2026-12-25T03:09:12Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2025",
+      "labels": [],
+      "event_count": 4
+    },
+    {
+      "number": 2026,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168011",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-25T03:09:45Z",
+      "updated_at": "2026-12-25T03:09:54Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2026",
+      "labels": [],
+      "event_count": 4
+    },
+    {
+      "number": 2027,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168090",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-25T03:10:51Z",
+      "updated_at": "2026-12-25T03:49:50Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2027",
+      "labels": [],
+      "event_count": 5
+    },
+    {
+      "number": 2029,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798169804",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-25T03:40:14Z",
+      "updated_at": "2026-12-25T03:40:25Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2029",
+      "labels": [],
+      "event_count": 4
+    },
+    {
+      "number": 2031,
+      "title": "New Horizontal_grid_cell : tempgrid_lsangelantoni-1798196551",
+      "author": "github-actions[bot]",
+      "merged_by": null,
+      "status": "open",
+      "state": "open",
+      "created_at": "2026-12-25T11:05:17Z",
+      "updated_at": "2026-12-25T11:05:26Z",
+      "merged_at": null,
+      "closed_at": null,
+      "url": "https://github.com/WCRP-CMIP/Essential-Model-Documentation/pull/2031",
+      "labels": [],
+      "event_count": 4
     }
   ],
   "events": [
@@ -86413,6 +86580,374 @@
       "type": "merged",
       "timestamp": "2026-12-18T18:35:18Z",
       "actor": "Darwyn72",
+      "detail": null
+    },
+    {
+      "pr": 2013,
+      "title": "Correct ARTS-ESM atmospheric V grid cell counts",
+      "type": "opened",
+      "timestamp": "2026-12-21T12:11:49Z",
+      "actor": "mashatarasevich",
+      "detail": null
+    },
+    {
+      "pr": 2014,
+      "title": "Correct ARTS-ESM ocean grid cell counts and southernmost latitudes",
+      "type": "opened",
+      "timestamp": "2026-12-21T12:28:11Z",
+      "actor": "mashatarasevich",
+      "detail": null
+    },
+    {
+      "pr": 1986,
+      "title": "New Model_component : miroc6-agcm",
+      "type": "review_comment",
+      "timestamp": "2026-12-22T08:22:43Z",
+      "actor": "Copilot",
+      "detail": {
+        "path": "model_component/miroc6-agcm.json"
+      }
+    },
+    {
+      "pr": 1986,
+      "title": "New Model_component : miroc6-agcm",
+      "type": "review",
+      "timestamp": "2026-12-22T08:22:43Z",
+      "actor": "copilot-pull-request-reviewer[bot]",
+      "detail": {
+        "state": "COMMENTED"
+      }
+    },
+    {
+      "pr": 1986,
+      "title": "New Model_component : miroc6-agcm",
+      "type": "review_comment",
+      "timestamp": "2026-12-23T01:58:04Z",
+      "actor": "tomhajimajam",
+      "detail": {
+        "path": "model_component/miroc6-agcm.json"
+      }
+    },
+    {
+      "pr": 1986,
+      "title": "New Model_component : miroc6-agcm",
+      "type": "review",
+      "timestamp": "2026-12-23T01:58:04Z",
+      "actor": "tomhajimajam",
+      "detail": {
+        "state": "COMMENTED"
+      }
+    },
+    {
+      "pr": 2015,
+      "title": "New Model : FGOALS-f3-HH",
+      "type": "opened",
+      "timestamp": "2026-12-23T09:49:23Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2015,
+      "title": "New Model : FGOALS-f3-HH",
+      "type": "body_edit",
+      "timestamp": "2026-12-23T09:49:23Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2015,
+      "title": "New Model : FGOALS-f3-HH",
+      "type": "body_edit",
+      "timestamp": "2026-12-23T09:49:31Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2015,
+      "title": "New Model : FGOALS-f3-HH",
+      "type": "comment",
+      "timestamp": "2026-12-23T09:49:33Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2017,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100185",
+      "type": "opened",
+      "timestamp": "2026-12-24T08:19:38Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2017,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100185",
+      "type": "body_edit",
+      "timestamp": "2026-12-24T08:19:38Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2017,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100185",
+      "type": "body_edit",
+      "timestamp": "2026-12-24T08:19:45Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2017,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100185",
+      "type": "comment",
+      "timestamp": "2026-12-24T08:19:47Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2019,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100774",
+      "type": "opened",
+      "timestamp": "2026-12-24T08:29:05Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2019,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100774",
+      "type": "body_edit",
+      "timestamp": "2026-12-24T08:29:05Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2019,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100774",
+      "type": "body_edit",
+      "timestamp": "2026-12-24T08:29:15Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2019,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100774",
+      "type": "comment",
+      "timestamp": "2026-12-24T08:29:18Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2022,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798162252",
+      "type": "opened",
+      "timestamp": "2026-12-25T02:58:54Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2022,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798162252",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T02:58:54Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2022,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798162252",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T02:59:03Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2022,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798162252",
+      "type": "comment",
+      "timestamp": "2026-12-25T02:59:05Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2025,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798161767",
+      "type": "opened",
+      "timestamp": "2026-12-25T03:09:02Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2025,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798161767",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:09:02Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2025,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798161767",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:09:10Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2025,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798161767",
+      "type": "comment",
+      "timestamp": "2026-12-25T03:09:12Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2026,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168011",
+      "type": "opened",
+      "timestamp": "2026-12-25T03:09:45Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2026,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168011",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:09:45Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2026,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168011",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:09:52Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2026,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168011",
+      "type": "comment",
+      "timestamp": "2026-12-25T03:09:54Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2027,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168090",
+      "type": "opened",
+      "timestamp": "2026-12-25T03:10:51Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2027,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168090",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:10:51Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2027,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168090",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:10:59Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2027,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168090",
+      "type": "comment",
+      "timestamp": "2026-12-25T03:11:00Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2029,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798169804",
+      "type": "opened",
+      "timestamp": "2026-12-25T03:40:14Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2029,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798169804",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:40:14Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2029,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798169804",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:40:23Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2029,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798169804",
+      "type": "comment",
+      "timestamp": "2026-12-25T03:40:25Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2019,
+      "title": "New Horizontal_grid_cell : tempgrid_yingbao-fio-1798100774",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:45:45Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2027,
+      "title": "New Vertical_computational_grid : tempgrid_yingbao-fio-1798168090",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T03:49:48Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2031,
+      "title": "New Horizontal_grid_cell : tempgrid_lsangelantoni-1798196551",
+      "type": "opened",
+      "timestamp": "2026-12-25T11:05:17Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2031,
+      "title": "New Horizontal_grid_cell : tempgrid_lsangelantoni-1798196551",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T11:05:17Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2031,
+      "title": "New Horizontal_grid_cell : tempgrid_lsangelantoni-1798196551",
+      "type": "body_edit",
+      "timestamp": "2026-12-25T11:05:25Z",
+      "actor": "github-actions",
+      "detail": null
+    },
+    {
+      "pr": 2031,
+      "title": "New Horizontal_grid_cell : tempgrid_lsangelantoni-1798196551",
+      "type": "comment",
+      "timestamp": "2026-12-25T11:05:26Z",
+      "actor": "github-actions[bot]",
+      "detail": null
+    },
+    {
+      "pr": 2015,
+      "title": "New Model : FGOALS-f3-HH",
+      "type": "comment",
+      "timestamp": "2026-12-27T02:57:36Z",
+      "actor": "bianH522-iap",
       "detail": null
     }
   ]
