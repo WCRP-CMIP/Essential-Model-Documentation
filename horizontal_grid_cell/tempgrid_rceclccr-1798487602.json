@@ -1,0 +1,29 @@
+{
+    "validation_key": "tempgrid_rceclccr-1798487602",
+    "ui_label": "Horizontal grid cell with a regular latitude longitude grid type and 1.25 x 0.9 degree resolution.",
+    "description": "The TaiAM1 finite-volume dynamical core stores the zonal wind US on 288 longitudes and 191 staggered latitudes (lon, slat). The longitudes start at 0 degrees east with a spacing of 1.25 degrees. The latitudes lie halfway between adjacent mass latitudes, from approximately 89.528796 degrees south to 89.528796 degrees north. The latitude spacing is 180/191 degrees.",
+    "alias": [
+        "TaiAM1 f09 US"
+    ],
+    "grid_mapping": "latitude-longitude",
+    "grid_type": "regular-latitude-longitude",
+    "n_cells": 55008,
+    "region": [
+        "global"
+    ],
+    "southernmost_latitude": -89.52879581151834,
+    "temporal_refinement": "static",
+    "truncation_method": "",
+    "truncation_number": "",
+    "units": "degree",
+    "westernmost_longitude": 0,
+    "x_resolution": 1.25,
+    "y_resolution": 0.9,
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:horizontal_grid_cell",
+        "esgvoc:HorizontalGridCell"
+    ],
+    "@id": "tempgrid_rceclccr-1798487602"
+}
