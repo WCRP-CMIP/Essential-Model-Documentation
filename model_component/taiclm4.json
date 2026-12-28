@@ -1,0 +1,24 @@
+{
+    "validation_key": "taiclm4",
+    "ui_label": "TaiCLM4",
+    "description": "TaiCLM4 is the land surface component of the Taiwan Earth System Model (TaiESM). It is based on version 4 of the Community Land Model (CLM4) and simulates exchanges of energy, water, and carbon between the land surface and the atmosphere (Lawrence et al., 2011).  TaiCLM4 extends CLM4 with an optional parameterization of three-dimensional radiation–topography interactions (Lee et al., 2020). Based on Monte Carlo simulations of solar radiative transfer over mountainous terrain (Chen et al., 2006; Liou et al., 2007; Lee et al., 2011), the scheme adjusts grid cell albedo to account for slope and aspect, shading by nearby mountains, and reflections between slopes. In CCSM4 simulations, the scheme altered surface energy fluxes and snowmelt in the Rocky Mountains (Lee et al., 2015) and reduced the winter cold bias over the Tibetan Plateau (Lee et al., 2019).",
+    "code_base": "",
+    "component": "land-surface",
+    "family": "clm",
+    "references": [
+        "https://doi.org/10.1029/2011MS000045",
+        "https://doi.org/10.5194/gmd-13-3887-2020",
+        "https://doi.org/10.1029/2006JD007163",
+        "https://doi.org/10.1029/2007GL031762",
+        "https://doi.org/10.1029/2010JD014722",
+        "https://doi.org/10.5194/acp-15-5405-2015",
+        "https://doi.org/10.1029/2018JD029592"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "taiclm4"
+}
