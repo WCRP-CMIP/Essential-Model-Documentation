@@ -1,0 +1,22 @@
+{
+    "validation_key": "taiam1",
+    "ui_label": "TaiAM1",
+    "description": "TaiAM1 is the atmospheric component of the Taiwan Earth System Model (TaiESM). It is based on the Community Atmosphere Model version 5.3 (CAM5.3), developed at the National Center for Atmospheric Research (NCAR), and employs a finite-volume dynamical core (Lee et al., 2020). In the standard TaiESM1 configuration, TaiAM1 uses a regular latitude–longitude grid with a horizontal resolution of 1.25° longitude × 0.94° latitude (288 × 192) and a hybrid sigma–pressure vertical coordinate with 30 levels and a model top at approximately 2 hPa.  TaiAM1 differs from CAM5.3 in its treatment of deep convection, cloud macrophysics, and aerosols. The modified Zhang–McFarlane deep convection scheme incorporates two additional triggers, unrestricted launching level (ULL) and convective inhibition (CIN) (Wang et al., 2015). The GFS–TaiESM–Sundqvist (GTS) cloud macrophysics scheme diagnoses cloud fraction from the subgrid-scale probability density function of total water (Shiu et al., 2021). The Statistical-Numerical Aerosol Parameterization (SNAP) is a three-moment aerosol scheme that tracks particle number, surface area, and mass (Chen et al., 2013; Tsai et al., 2015).",
+    "code_base": "https://github.com/rceclccr/TaiESM",
+    "component": "atmosphere",
+    "family": "cam",
+    "references": [
+        "https://doi.org/10.5194/gmd-13-3887-2020",
+        "https://doi.org/10.1002/2015JD023337",
+        "https://doi.org/10.5194/gmd-14-177-2021",
+        "https://doi.org/10.5194/acp-13-10483-2013",
+        "https://doi.org/10.1002/2014JD022899"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "taiam1"
+}
