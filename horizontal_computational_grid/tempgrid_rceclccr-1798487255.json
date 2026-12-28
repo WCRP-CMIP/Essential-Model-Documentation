@@ -1,0 +1,16 @@
+{
+    "validation_key": "tempgrid_rceclccr-1798487255",
+    "ui_label": "",
+    "description": "TaiCLM4 in TaiESM1 uses a regular latitude–longitude grid with 288 longitudes and 192 latitudes. Land surface state variables are associated with the grid cell centers.",
+    "arrangement": "arakawa-a",
+    "horizontal_subgrids": [
+        "g167_mass"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:horizontal_computational_grid",
+        "esgvoc:HorizontalComputationalGrid"
+    ],
+    "@id": "tempgrid_rceclccr-1798487255"
+}
