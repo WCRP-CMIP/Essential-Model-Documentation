@@ -1,0 +1,20 @@
+{
+    "validation_key": "pop2",
+    "ui_label": "POP2",
+    "description": "The Parallel Ocean Program version 2 (POP2), developed at Los Alamos National Laboratory (LANL), is the ocean circulation component of TaiESM1 and TaiESM1-HH. It solves the hydrostatic primitive equations under the Boussinesq approximation using a depth-based vertical coordinate. POP2 employs an Arakawa B grid, with temperature and salinity at cell centers and both horizontal velocity components at cell corners (Danabasoglu et al., 2012).  TaiESM1 uses a nominal 1° displaced-pole grid (gx1v6, 320 × 384) with 60 vertical levels and a maximum depth of approximately 5,500 m (Lee et al., 2020). This configuration uses the K-profile parameterization (KPP) for vertical mixing and the Gent–McWilliams scheme for mesoscale eddy transport.  TaiESM1-HH uses a nominal 0.1° tripolar grid (tx0.1v2) and the same 62-level vertical grid as the high-resolution configuration of the Community Earth System Model version 1.3 (CESM1.3), with a maximum depth of 6,000 m (Chang et al., 2020). It retains KPP for vertical mixing and uses biharmonic horizontal mixing for both momentum and tracers. The Gent–McWilliams mesoscale eddy parameterization and the submesoscale mixed layer parameterization are both disabled.",
+    "code_base": "",
+    "component": "ocean",
+    "family": "",
+    "references": [
+        "https://doi.org/10.1175/JCLI-D-11-00091.1",
+        "https://doi.org/10.5194/gmd-13-3887-2020",
+        "https://doi.org/10.1029/2020MS002298"
+    ],
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_component",
+        "esgvoc:ModelComponent"
+    ],
+    "@id": "pop2"
+}
