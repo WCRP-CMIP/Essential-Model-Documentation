@@ -1,0 +1,29 @@
+{
+    "validation_key": "tempgrid_rceclccr-1798487760",
+    "ui_label": "Horizontal grid cell with a regular latitude longitude grid type and 1.25 x 0.9 degree resolution.",
+    "description": "The TaiAM1 finite-volume dynamical core stores the meridional wind VS on 288 staggered longitudes and 192 latitudes (slon, lat). The stored longitude axis starts at -0.625 degrees east and advances by 1.25 degrees. After conversion to the range [0, 360), the smallest longitude on the southernmost row is 0.625 degrees east. The latitude axis includes both poles with a spacing of 180/191 degrees.",
+    "alias": [
+        "TaiAM1 f09 VS"
+    ],
+    "grid_mapping": "latitude-longitude",
+    "grid_type": "regular-latitude-longitude",
+    "n_cells": 55296,
+    "region": [
+        "global"
+    ],
+    "southernmost_latitude": -90,
+    "temporal_refinement": "static",
+    "truncation_method": "",
+    "truncation_number": "",
+    "units": "degree",
+    "westernmost_longitude": 0.625,
+    "x_resolution": 1.25,
+    "y_resolution": 0.9,
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:horizontal_grid_cell",
+        "esgvoc:HorizontalGridCell"
+    ],
+    "@id": "tempgrid_rceclccr-1798487760"
+}
