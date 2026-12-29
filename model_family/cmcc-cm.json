@@ -1,0 +1,29 @@
+{
+    "validation_key": "cmcc-cm",
+    "ui_label": "CMCC-CM",
+    "description": "The CMCC Climate Model family simulates the coupled global climate dynamics for past, contemporary, and future projections.",
+    "collaborative_institutions": "",
+    "established": 2011,
+    "family_type": "model",
+    "primary_institution": "cmcc",
+    "references": [
+        "https://www.cmcc.it/what-we-do/data-services-and-applications/data-list"
+    ],
+    "representative_member": "CMCC-CM2",
+    "scientific_domains": [
+        "aerosol",
+        "atmosphere",
+        "land-surface",
+        "ocean",
+        "land-ice",
+        "sea-ice"
+    ],
+    "website": "https://www.cmcc.it/what-we-do/data-services-and-applications/data-list",
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_family",
+        "esgvoc:ModelFamily"
+    ],
+    "@id": "cmcc-cm"
+}
