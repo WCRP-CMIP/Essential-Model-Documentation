@@ -1,0 +1,34 @@
+{
+    "validation_key": "taiesm",
+    "ui_label": "TaiESM",
+    "description": "The Taiwan Earth System Model (TaiESM) is a family of coupled global climate models developed at the Research Center for Environmental Changes, Academia Sinica (AS-RCEC), Taiwan. TaiESM simulates interactions among the atmosphere, ocean, land surface and sea ice. The models are used to study climate variability and change, with particular emphasis on the East Asian monsoon, precipitation extremes and the effects of anthropogenic greenhouse gas and aerosol emissions.  TaiESM builds on the Community Earth System Model (CESM) developed at the National Center for Atmospheric Research (NCAR). The first generation introduced changes to the representation of deep convection, cloud fraction, aerosols and the effects of topography on surface solar radiation. TaiESM1 contributed simulations to Phase 6 of the Coupled Model Intercomparison Project (CMIP6). Members of the TaiESM family differ in spatial resolution, atmospheric dynamics, physical parameterizations and ocean model components.  The TaiESM family includes TaiESM1, its high-resolution configuration TaiESM1-HH, and the next-generation TaiESM2.",
+    "collaborative_institutions": [
+        "ntu"
+    ],
+    "established": 2020,
+    "family_type": "model",
+    "primary_institution": "as-rcec",
+    "references": [
+        "https://doi.org/10.5194/gmd-13-3887-2020",
+        "https://doi.org/10.1029/2020MS002353"
+    ],
+    "representative_member": "TaiESM1",
+    "scientific_domains": [
+        "aerosol",
+        "atmosphere",
+        "land-surface",
+        "ocean",
+        "atmospheric-chemistry",
+        "sea-ice",
+        "land-ice",
+        "ocean-biogeochemistry"
+    ],
+    "website": "https://rcec.sinica.edu.tw/index_en.php?action=researchGroup&cid=1",
+    "@context": "_context",
+    "@type": [
+        "emd",
+        "wcrp:model_family",
+        "esgvoc:ModelFamily"
+    ],
+    "@id": "taiesm"
+}
