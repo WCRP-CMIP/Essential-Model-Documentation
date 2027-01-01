@@ -8,14 +8,14 @@
     "Collection"
   ],
   "contents": [
-    {"@id": "standard"},
     {"@id": "360-day"},
-    {"@id": "none"},
-    {"@id": "tai"},
-    {"@id": "366-day"},
-    {"@id": "proleptic-gregorian"},
+    {"@id": "365-day"},
     {"@id": "utc"},
+    {"@id": "none"},
     {"@id": "julian"},
-    {"@id": "365-day"}
+    {"@id": "proleptic-gregorian"},
+    {"@id": "366-day"},
+    {"@id": "standard"},
+    {"@id": "tai"}
   ]
 }
