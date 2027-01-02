@@ -8,13 +8,13 @@
     "Collection"
   ],
   "contents": [
-    {"@id": "vorticity"},
-    {"@id": "divergence"},
-    {"@id": "velocity"},
     {"@id": "x-velocity"},
+    {"@id": "u-velocity"},
+    {"@id": "velocity"},
     {"@id": "v-velocity"},
-    {"@id": "mass"},
+    {"@id": "divergence"},
+    {"@id": "vorticity"},
     {"@id": "y-velocity"},
-    {"@id": "u-velocity"}
+    {"@id": "mass"}
   ]
 }
